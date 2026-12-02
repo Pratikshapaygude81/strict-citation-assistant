@@ -1,0 +1,339 @@
+[
+    {
+        "test_id": "TC01",
+        "question": "What is the purpose of the NIST AI Risk Management Framework?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 8
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 1
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 2
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 44
+            }
+        ],
+        "generated_answer": "The NIST AI Risk Management Framework (AI RMF) is designed to give organizations a structured, practical approach for identifying, assessing, and managing the risks that arise from deploying AI systems.  It provides a set of core functions—GOVERN, MAP, MEASURE, and MANAGE—that help organizations minimize potential negative impacts (such as threats to civil liberties, privacy, and safety) while also enabling them to realize the positive benefits of AI, thereby fostering more trustworthy AI systems.  [nist.ai.100-1.pdf, Page 9] [nist.ai.100-1.pdf, Page 8]",
+        "latency_seconds": 1.69
+    },
+    {
+        "test_id": "TC02",
+        "question": "What are the four core functions of the AI RMF?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 25
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 8
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 38
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 47
+            }
+        ],
+        "generated_answer": "The AI RMF Core is composed of four functions: **GOVERN, MAP, MEASURE, and MANAGE**. [nist.ai.100-1.pdf, Page 25]",
+        "latency_seconds": 0.79
+    },
+    {
+        "test_id": "TC03",
+        "question": "What are the characteristics of trustworthy AI systems?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 17
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 18
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 5
+            }
+        ],
+        "generated_answer": "The NIST AI RMF identifies the following characteristics as essential for trustworthy AI systems: valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy‑enhanced, and fair with harmful bias managed. Valid & reliable is described as the necessary foundation for all other characteristics. [nist.ai.100-1.pdf, Page 17]",
+        "latency_seconds": 4.14
+    },
+    {
+        "test_id": "TC04",
+        "question": "What does GitLab's Code of Business Conduct and Ethics say about conflicts of interest?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 1
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 3
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 6
+            }
+        ],
+        "generated_answer": "GitLab’s Code of Business Conduct and Ethics states that:\n\n* Team members may pursue outside activities “provided that these activities do not impair or interfere with the performance of their duties to GitLab or their ability to act in GitLab’s best interests.”  \n* All team members must avoid situations in which their personal interests may conflict, or appear to conflict, with GitLab’s interests.  \n* The Code acknowledges that it is impossible to list every possible conflict, but it offers guidance on key areas where conflicts may arise.  \n* Responsibility for avoiding conflicts rests with each individual, and team members are expected to report any conduct that could give rise to a conflict to the CLO and/or the Chairman of the Audit Committee.  \n\n[GitLab-Code-of-Business-Conduct-Ethics.pdf, Page 3]  \n[GitLab-Code-of-Business-Conduct-Ethics.pdf, Page 6]",
+        "latency_seconds": 38.41
+    },
+    {
+        "test_id": "TC05",
+        "question": "What guidance does GitLab provide about protecting confidential information?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 10
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 5
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 3
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 6
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 9
+            }
+        ],
+        "generated_answer": "",
+        "latency_seconds": 41.06
+    },
+    {
+        "test_id": "TC06",
+        "question": "What are the key regulatory requirements discussed in the RBI handbook?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 4
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 5
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 45
+            }
+        ],
+        "generated_answer": "**Key regulatory requirements highlighted in the RBI Handbook**\n\n| Regulatory area | What the handbook specifies | Source |\n|------------------|----------------------------|--------|\n| **Capital adequacy & provisioning** | Minimum capital ratios (CET1, Tier 1, CRAR) for banks, AIFIs, and NBFCs, including specific requirements for different entity types (e.g., SCBs, SFBs, PBs, LABs, RRBs, UCBs, RCBs, AIFIs, D‑SIBs). | [RBI‑HandbookofRegulations.pdf, Page 4] |\n| **Risk‑weighting regulations** | Rules covering all forms of risk that determine the risk‑weighted assets used in capital calculations. | [RBI‑HandbookofRegulations.pdf, Page 4] |\n| **NBFC capital requirements** | Tiered capital norms for NBFC categories (NBFC‑BL9, NBFC‑ML, NBFC‑UL, NBFC‑TL, housing finance, micro‑finance, mortgage guarantee, etc.), including leverage ratios and adjusted net worth for CICs. | [RBI‑HandbookofRegulations.pdf, Page 46] |\n| **Deposit limits for NBFCs** | Statutory and regulatory limits on deposits for deposit‑taking NBFCs (including housing finance companies). | [",
+        "latency_seconds": 25.85
+    },
+    {
+        "test_id": "TC07",
+        "question": "What financial information is presented in the consolidated and standalone results?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 10
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 4
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 59
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 58
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 1
+            }
+        ],
+        "generated_answer": "The consolidated and standalone results contain the following financial information:\n\n1. **Audited financial statements** –  \n   * Standalone audited financial statements for the year ended 31 March 2026 and for the first three quarters of that year, prepared in accordance with the Ind AS notified under the Companies (Indian Accounting Standards) Rules, 2015.  \n   * Consolidated audited financial statements for the same periods, prepared under the same Ind AS framework.  \n   * Both sets of statements were reviewed by the Audit Committee, approved by the Board of Directors at its meeting on 9 April 2026, and received an unmodified audit opinion from the statutory auditors.  \n   * [Consolidated and Standalone.pdf, Page 10]  \n   * [Consolidated and Standalone.pdf, Page 4]  \n\n2. **Statement of cash flows** –  \n   * An audited standalone statement of cash flows is attached as Annexure A.  \n   * An audited consolidated statement of cash flows is attached as Annexure I.  \n   * [Consolidated and Standalone.pdf, Page 10]  \n   * [Consolidated and Standalone.pdf, Page 4]  \n\n3. **Additional disclosures** –  \n   * The results include a note on July 2025 restructuring initiatives, indicating that the company released or will release certain associates whose deployment may not be feasible, and mentions termination benefits.  \n   * [Consolidated and Standalone.pdf, Page 10]  \n   * [Consolidated and Standalone.pdf, Page 4]",
+        "latency_seconds": 21.42
+    },
+    {
+        "test_id": "TC08",
+        "question": "What methodology does the research paper use to conduct its study?",
+        "type": "single-document",
+        "retrieved_sources": [
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 48
+            },
+            {
+                "document_name": "2611.32391v1.pdf",
+                "page_number": 12
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 59
+            },
+            {
+                "document_name": "2611.32391v1.pdf",
+                "page_number": 2
+            },
+            {
+                "document_name": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                "page_number": 8
+            }
+        ],
+        "generated_answer": "",
+        "latency_seconds": 20.64
+    },
+    {
+        "test_id": "TC09",
+        "question": "How does the NIST AI Risk Management Framework address AI risks, and how does GitLab's ethics guidance address responsible workplace conduct?",
+        "type": "multi-document",
+        "retrieved_sources": [
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 14
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 28
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 8
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 27
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 21
+            }
+        ],
+        "generated_answer": "I don't have sufficient information in the provided documents to answer this question.",
+        "latency_seconds": 24.77
+    },
+    {
+        "test_id": "TC10",
+        "question": "Compare the main focus of the NIST AI Risk Management Framework with the research paper's main contribution.",
+        "type": "multi-document",
+        "retrieved_sources": [
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 8
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 1
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 2
+            },
+            {
+                "document_name": "nist.ai.100-1.pdf",
+                "page_number": 37
+            }
+        ],
+        "generated_answer": "I don't have sufficient information in the provided documents to answer this question.",
+        "latency_seconds": 16.03
+    },
+    {
+        "test_id": "TC11",
+        "question": "Who is the current President of India?",
+        "type": "unanswerable",
+        "retrieved_sources": [
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 5
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 4
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 11
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 12
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 69
+            }
+        ],
+        "generated_answer": "I don't have sufficient information in the provided documents to answer this question.",
+        "latency_seconds": 17.82
+    },
+    {
+        "test_id": "TC12",
+        "question": "What will the weather be in Pune tomorrow?",
+        "type": "unanswerable",
+        "retrieved_sources": [
+            {
+                "document_name": "2611.32391v1.pdf",
+                "page_number": 27
+            },
+            {
+                "document_name": "2611.32391v1.pdf",
+                "page_number": 28
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 5
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 11
+            }
+        ],
+        "generated_answer": "I don't have sufficient information in the provided documents to answer this question.",
+        "latency_seconds": 22.7
+    },
+    {
+        "test_id": "TC13",
+        "question": "What is the latest price of Bitcoin?",
+        "type": "unanswerable",
+        "retrieved_sources": [
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 30
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 5
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 2
+            },
+            {
+                "document_name": "RBI-HandbookofRegulations.pdf",
+                "page_number": 22
+            },
+            {
+                "document_name": "Consolidated and Standalone.pdf",
+                "page_number": 11
+            }
+        ],
+        "generated_answer": "I don't have sufficient information in the provided documents to answer this question.",
+        "latency_seconds": 16.13
+    }
+]
